@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Stickeroo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ef4bf239307f52369f5e3804f9c13079100a52c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Stickeroo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Stickeroo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

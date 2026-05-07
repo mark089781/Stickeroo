@@ -1,31 +1,179 @@
-html {
-  font-size: 14px;
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+:root {
+  --pink:    #FF6B9D;
+  --purple:  #A855F7;
+  --yellow:  #FBBF24;
+  --green:   #34D399;
+  --blue:    #60A5FA;
+  --orange:  #FB923C;
+  --red:     #F87171;
+  --bg:      #FFF8FC;
+  --card:    #FFFFFF;
+  --text:    #2D1B69;
+  --muted:   #9CA3AF;
+  --border:  #F3E8FF;
+  --shadow:  0 4px 24px rgba(168,85,247,0.10);
+  --shadow-lg: 0 8px 40px rgba(168,85,247,0.18);
+  --radius:  16px;
+  --radius-lg: 24px;
+  --font-display: 'Fredoka One', cursive;
+  --font-body:    'Nunito', sans-serif;
 }
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
+ 
+html { scroll-behavior: smooth; }
+ 
 body {
-  margin-bottom: 60px;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+ 
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-size: 60px 60px, 90px 90px, 75px 75px;
+  background-position: 0 0, 30px 30px, 15px 45px;
+  opacity: 0.4;
+  pointer-events: none;
+  z-index: 0;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+a {
+  text-decoration: none;
+}
+ 
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--border);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 64px;
+}
+ 
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--purple);
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.nav-logo span { color: var(--pink); }
+ 
+.nav-links { display: flex; gap: 24px; margin-left: auto; }
+.nav-link {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 6px 0;
+  border-bottom: 2.5px solid transparent;
+  transition: all 0.2s;
+}
+.nav-link:hover, .nav-link.active { color: var(--purple); border-bottom-color: var(--purple); }
+ 
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  letter-spacing: 0.3px;
+  text-decoration: none;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 28px;
 }
+ 
+#home .hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 32px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+ 
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #FEF9C3;
+  border: 2px solid #FDE047;
+  color: #854D0E;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+}
+ 
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+.hero-title .accent-pink   { color: var(--pink); }
+.hero-title .accent-purple { color: var(--purple); }
+ 
+.hero-desc {
+  font-size: 17px;
+  color: #6B7280;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  font-weight: 600;
+}
+ 
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+ 
+.Dino-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-title {
+  display: flex;
+  justify-content: center;
+}
+
+.howitwork-box {
+  background:var(--purple);
+  border-radius: 5px;
+  height: 120px;
+}
+ 
+
+ 
+
+
+ 
+ 

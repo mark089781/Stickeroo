@@ -1,8 +1,50 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
+    ViewData["Page"] = "home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+ <div class="hero">
+    <div class="hero-left">
+      <h1 class="hero-title">
+        Create your<br>
+        <span class="accent-pink">own</span>
+        <span class="accent-purple"> sticker!</span>
+      </h1>
+
+
+      <p class="hero-desc">
+        Draw, design, and print your sticker instantly.<br>
+        Share it with everyone in the gallery.
+      </p>
+
+
+      <div class="hero-btns">
+        <button class="btn btn-primary btn-lg" onclick="startCreate()">
+           CREATE STICKER
+        </button>
+        <button class="btn btn-outline btn-lg" onclick="goTo('gallery')">
+          🖼 VIEW GALLERY
+        </button>
+      </div>
+    </div>
+   
+    <div class="Dino-art">
+      <img src="~/img/Dino.png" class="logo">
+    </div>
+  </div>
+
+  <hr class="fancy">
+ 
+  <div class="how-section" id="how-works">
+    <h2 class="section-title">HOW IT WORKS</h2>
+
+
+    <div class="howitwork-box">
+        <div class="Create circle">
+          <p class="create"></p>
+          <p class="create">Create</p>
+        </div>
+    </div>
+  </div>
+
+ </div>
